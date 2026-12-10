@@ -48,4 +48,4 @@ Scrum Master and designer in a six-person team.
 ## Tools
 Figma, Asana, Scrum, APA 7 referencing.
 
-Coursework for James Cook University. Shared team deliverables are not included.
+Coursework for James Cook University
