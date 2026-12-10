@@ -14,22 +14,28 @@ Scrum Master and designer in a six-person team.
 
 ### Wireframes
 ![Gift vouchers wireframe](images/wireframe-gift-vouchers.png)
+
 *Gift voucher purchase page (desktop).*
 
 ![Admin vouchers wireframe](images/wireframe-admin-vouchers.png)
+
 *Admin page to look up a voucher code and mark it as used.*
 
 ### High-fidelity designs (Figma)
 ![Gift vouchers](images/hifi-gift-vouchers.png)
+
 *Gift voucher purchase page: amount, recipient, personal message and live voucher preview.*
 
 ![Voucher confirmation](images/hifi-voucher-confirmation.png)
+
 *Confirmation after purchase.*
 
 ![Admin voucher lookup](images/hifi-admin-voucher-lookup.png)
+
 *Admin voucher lookup with a mark-as-used confirmation and an already-used state.*
 
 ![Admin monthly specials](images/hifi-admin-monthly-specials.png)
+
 *Admin page to add and edit monthly specials.*
 
 <img src="images/hifi-monthly-specials-mobile.png" alt="Monthly specials on mobile" width="240">
